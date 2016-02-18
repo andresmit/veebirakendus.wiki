@@ -2,7 +2,6 @@ Raamatute laenutamise, ostu-müügi rakendus. Kasutaja laeb üles raamatupildi, 
 
 #Prototüüp
 
-Pidoco link saadetud.
 Pildid prototüübist: http://imgur.com/a/5ZXlg
 
 #Funktsionaalsed nõuded
