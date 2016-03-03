@@ -31,6 +31,7 @@ Kuna meeskond koosneb kahest inimesest, puudub projektijuht.
 **Madis** - backend ehk veebilehe ja andmete ühendamine. 
 
 **Magnar** - frontend ehk veebilehe välimus, reageerimine kasutajale. 
+
 Ülesanded jaotatakse üldiselt vastavalt rollile. 
 Projekti jooksul on aeg jaotatud ühtlaselt algusest lõpuni, väikese varuga. Vajadusel koguneme, et arendada, kuid üldiselt teeb igaüks kodus. 
 
