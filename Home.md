@@ -34,5 +34,6 @@ Kuna meeskond koosneb kahest inimesest, puudub projektijuht.
 
 Ülesanded jaotatakse üldiselt vastavalt rollile. 
 Projekti jooksul on aeg jaotatud ühtlaselt algusest lõpuni, väikese varuga. Vajadusel koguneme, et arendada, kuid üldiselt teeb igaüks kodus. 
+Täpsem jaotus: https://docs.google.com/spreadsheets/d/1H645NP4O1CaLfUd_EnE5tCsjs16IrH9Bbys1Xlb9sHI/edit?ts=56c5c28e#gid=0
 
 **Testkeskkond** - http://kodu.ut.ee/~mpilvet/Raamatuturg/
